@@ -1,5 +1,22 @@
 ---
 title: GTA Tips for the Time Strapped
 ---
+## Start Here
+- [General](General.md)
 
-This file has been created automatically by GitHub Publish plugin. Quartz expects a 'index.md' at the top level to render the home page of your site, feel free to edit the title and write your content!
+
+## Chapters & Events
+- [Chapter 1](Chapter%201.md)
+- [Chapter 2](Chapter%202.md)
+- [Chapter 3](Chapter%203.md)
+- [Chapter 4](Chapter%204.md)
+- [Chapter 5](Chapter%205.md)
+- [Anytime Events](Anytime%20Events.md)
+
+## Gameplay
+- [CRIME](CRIME.md)
+- [Focus](Focus.md)
+
+## Gear
+- [Vehicles](Vehicles.md)
+- [Weapons](Weapons.md)

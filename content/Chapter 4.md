@@ -1,0 +1,1 @@
+- There will be options to 'Call My Vehicle' at a phone in the safehouse. This will skip you all the way out of the safehouse into your vehicle and save a bunch of time.

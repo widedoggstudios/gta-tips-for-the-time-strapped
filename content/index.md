@@ -14,7 +14,7 @@ title: GTA Tips for the Time Strapped
 - [Anytime Events](Anytime%20Events.md)
 
 ## Gameplay
-- [CRIME](CRIME.md)
+- [Crime](Crime.md)
 - [Focus](Focus.md)
 
 ## Gear

@@ -1,2 +1,0 @@
-- The only upgrades that REALLY matter for weapons are silencers. Other things can be great but put a silencer on every gun you own. Unfortunately lack of silencers make most of the 'legendary' guns you come across pointless.
-- You can equip and unequip your weapons while in the car seat, you don't need to go to the boot.

@@ -1,6 +1,0 @@
-- When you upgrade a car and money is a little tight towards the start - leave the nitrous to the very end. It isn't easy to check if you've fully upgraded a car without going to a garage, but if you only do the nitrous when everything else is done you can test it super easily
-- From the very start put a bunch of outfits in your car boot so you can change when you're out to get away from police (do this at the wardrobe). You can also put 3 of each type of accessory (mask/hat/glasses etc.) which is a good idea for losing police.
-- You can get a mask/bandana at Ammunation
-- Turbos claim better stats than superchargers but in realistic driving the superchargers can often be better. Turbo only kicks in at high revs and can make it easier to lose control of the car, supercharger is smoother
-- $12k for the Scooter Bros upgrade might seem like a lot at first but it's easily the best investment in the game. You'll make the money back in a few days if you wreck a few nice cars you own
-- You can actually fast travel if you order a taxi. It costs $100 extra to skip the journey but if you L2 on the driver the option is there. This is super handy for skipping time also if you can afford it, but mostly good for quickly getting home to bed and back out if you need to, or if you need to get to the other side of the map.

@@ -22,6 +22,8 @@
 
 - If you do the drone time trials (only really worth doing if you end up enjoying them since they're pretty hard for not much reward) try to do basically all steering with the right stick, and go in first person for it
 
+- You don't need to work out if you don't want to. It seems to make it a bit easier overpowering people trying to grab you but that's all I've really found. If you do it's better to do it when you can have both characters together since then they'll both do it at the same time. Cardio is worth it but you will end up leveling that inadvertently running around anyway.
+
 ### General Gameplay
 
 - When an NPC has an insane plan or suggests you do something that seems insane, always go along with it
